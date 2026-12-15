@@ -1,0 +1,36 @@
+# Operating system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Editor and IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Local environment files (never commit secrets)
+.env
+.env.*
+
+# Dependencies and test output, in case tools are added locally
+node_modules/
+__pycache__/
+test-results/
+playwright-report/
+
+# Never commit real patient or exported clinic data
+*.csv
+*.xlsx
+*.xls
